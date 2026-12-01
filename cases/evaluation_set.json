@@ -1,0 +1,31 @@
+{
+  "_about": "Inputs for evaluate.py. Each reworded input keeps Case A's facts (weekday evenings, online or in person, 3 miles, clearance unsure) and rewords the wants and the free-text statement. 'expected_top' is the judged right first recommendation, written down before running the methods.",
+  "inputs": [
+    {"id": "A", "base": "A",
+     "expected_top": ["Digital access buddy"],
+     "why": "Only role that is confirmed eligible and meets both wants."},
+    {"id": "B", "base": "B",
+     "expected_top": ["Digital skills facilitator", "Form-filling volunteer"],
+     "why": "Either is defensible: best confirmed role (facilitator) or best match pending a distance check (form-filling). The online buddy role is wrong."},
+    {"id": "A-reworded-1", "base": "A",
+     "wants": [{"text": "support one person at a time", "weight": 3},
+               {"text": "teach older people to use tablets", "weight": 2}],
+     "statement": "I'd like to support one person at a time, ideally teaching older people to use tablets. I can only do weekday evenings, remote is fine, and I can get about 3 miles. I'm not sure if my DBS check still counts for a new role.",
+     "expected_top": ["Digital access buddy"], "why": "Same facts and meaning as Case A."},
+    {"id": "A-reworded-2", "base": "A",
+     "wants": [{"text": "pair up with one person", "weight": 3},
+               {"text": "show people how to do video calls and email", "weight": 2}],
+     "statement": "I want to pair up with one person and show them how to do video calls and email. Monday to Friday after work suits me; I'm happy to do it from home or within 3 miles. My background check may have lapsed.",
+     "expected_top": ["Digital access buddy"], "why": "Same facts and meaning as Case A."},
+    {"id": "A-reworded-3", "base": "A",
+     "wants": [{"text": "be a buddy for one person", "weight": 3},
+               {"text": "help with IT and tech stuff", "weight": 2}],
+     "statement": "I'd love to be a buddy for one person, helping with IT and tech stuff. Weeknights only, remote or up to 3 miles away. Not sure my safeguarding check transfers.",
+     "expected_top": ["Digital access buddy"], "why": "Same facts and meaning as Case A."},
+    {"id": "A-reworded-4", "base": "A",
+     "wants": [{"text": "mentor individuals", "weight": 3},
+               {"text": "coach people on their laptops", "weight": 2}],
+     "statement": "I'd like to mentor individuals, perhaps coaching people on their laptops. Free on weekday evenings, can work remotely or travel 3 miles. Unsure whether my clearance is still valid.",
+     "expected_top": ["Digital access buddy"], "why": "Same facts and meaning as Case A."}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Case A",
+  "statement": "I want to help one to one, ideally using my digital support skills. I'm free weekday evenings only, online is fine, and I can travel up to 3 miles. I don't know whether my safeguarding clearance is valid for a new role.",
+  "requirements": {
+    "availability": {"days": ["Mon", "Tue", "Wed", "Thu", "Fri"], "times": ["evening"]},
+    "modes": ["online", "in_person"],
+    "max_travel_miles": 3
+  },
+  "wants": [
+    {"text": "help one to one", "weight": 3, "essential": false},
+    {"text": "ideally using digital support skills", "weight": 2, "essential": false}
+  ],
+  "facts": {
+    "safeguarding_clearance": "unsure"
+  }
+}
