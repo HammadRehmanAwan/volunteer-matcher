@@ -1,0 +1,41 @@
+{
+  "_about": "Shared vocabulary. Each concept lists the different words volunteers and listings use for the same thing. Matching a term produces a [derived] tag with the phrase quoted as evidence. Bare 'online' is deliberately NOT a digital_support term: in listings it usually describes delivery mode, which is a separate recorded field.",
+  "concepts": {
+    "one_to_one": {
+      "label": "one to one",
+      "terms": ["one to one", "1:1", "1 to 1", "one on one", "individually", "individual support", "personal support", "buddy"]
+    },
+    "group_or_team": {
+      "label": "group or team work",
+      "terms": ["group", "small team", "team", "class", "workshop", "classroom"]
+    },
+    "digital_support": {
+      "label": "digital support",
+      "terms": ["digital", "get online", "getting online", "go online", "online forms", "internet", "computer", "computers", "laptop", "tablet", "smartphone", "smartphones", "mobile phone", "phones", "email", "apps", "tech", "technology", "it support", "websites"]
+    },
+    "language_support": {
+      "label": "language support",
+      "terms": ["english", "esol", "language", "conversation", "practise speaking"]
+    },
+    "literacy": {
+      "label": "reading and literacy",
+      "terms": ["reading", "readers", "literacy", "books"]
+    },
+    "food_support": {
+      "label": "food support",
+      "terms": ["food", "parcel", "parcels", "packing", "packer", "food bank"]
+    },
+    "hospitality": {
+      "label": "hospitality",
+      "terms": ["cafe", "host", "hosting", "serving", "welcome"]
+    },
+    "admin_help": {
+      "label": "help with forms and admin",
+      "terms": ["forms", "form filling", "paperwork", "applications", "admin"]
+    }
+  },
+  "opposites": {
+    "one_to_one": "group_or_team",
+    "group_or_team": "one_to_one"
+  }
+}

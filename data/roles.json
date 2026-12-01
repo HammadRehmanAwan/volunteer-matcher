@@ -1,0 +1,33 @@
+{
+  "_about": "Role records exactly as listed. Nothing in this file is inferred: a field the listing does not state is null, and 'requirements_listed' holds only requirements the listing names. Tags the matcher adds are computed at run time and always printed as [derived].",
+  "roles": [
+    {"id": "R1", "title": "Digital access buddy",
+     "description": "Helping adults one to one to get online.",
+     "day": "Wed", "time": "evening", "mode": "online", "distance_miles": null,
+     "requirements_listed": []},
+    {"id": "R2", "title": "Community cafe host",
+     "description": "",
+     "day": "Tue", "time": "daytime", "mode": null, "distance_miles": 1,
+     "requirements_listed": []},
+    {"id": "R3", "title": "Youth reading mentor",
+     "description": "One to one with young readers.",
+     "day": "Thu", "time": "evening", "mode": null, "distance_miles": 2,
+     "requirements_listed": ["verified_safeguarding_clearance"]},
+    {"id": "R4", "title": "Food parcel packer",
+     "description": "Works in a small team.",
+     "day": "Tue", "time": "evening", "mode": null, "distance_miles": 2,
+     "requirements_listed": []},
+    {"id": "R5", "title": "Conversation partner",
+     "description": "Helping adults practise English one to one.",
+     "day": "Mon", "time": "evening", "mode": null, "distance_miles": 5,
+     "requirements_listed": []},
+    {"id": "R6", "title": "Form-filling volunteer",
+     "description": "Helping people one to one with online forms.",
+     "day": "Thu", "time": "evening", "mode": "in_person", "distance_miles": null,
+     "requirements_listed": []},
+    {"id": "R7", "title": "Digital skills facilitator",
+     "description": "Leading a group session on smartphone basics.",
+     "day": "Fri", "time": "evening", "mode": null, "distance_miles": 1,
+     "requirements_listed": []}
+  ]
+}
